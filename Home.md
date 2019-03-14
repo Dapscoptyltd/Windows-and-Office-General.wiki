@@ -1,1 +1,3 @@
 Welcome to the Windows-and-Office-General wiki!
+14 March 2019: The last two weeks have seen a major update of the vba code base and one project "Slasher" completed. The Slasher project is a steroidal version of MS Word find and replace, and enables the user to find and remove forward slashes used as prepostions, conjunctions and other barbarity from documents. 
+The next job is to find and include the project code done for TfNSW some years ago. 
